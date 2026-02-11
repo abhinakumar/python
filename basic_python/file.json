@@ -1,0 +1,12 @@
+{
+    "id": "101",
+    "name": "john",
+    "age": 22,
+    "marks": {
+        "sub1": 34
+    },
+    "skill": [
+        "dsa",
+        "python"
+    ]
+}
